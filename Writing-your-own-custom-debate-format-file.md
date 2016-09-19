@@ -12,7 +12,7 @@ _Note: In the user interface we call it a "debate style", and in the source code
 
 # Where to put the file
 
-You should create a directory called **debatekeeper** on (the root directory of) your phone, and place the XML file in there. It must have the file extension **.xml**.  If you give your file the same name as one of the built-in styles, then your custom file will override the built-in style. Otherwise, Debatekeeper will just add it to the list.
+You should create a directory called **debatekeeper** in (the root directory of) your phone, and place the XML file in there. It must have the file extension **.xml**.  If you give your file the same name as one of the built-in styles, then your custom file will override the built-in style. Otherwise, Debatekeeper will just add it to the list.
 
 The easiest way to do this is with a USB cable and your computer. But you could also e-mail it to yourself or load it in through cloud storage like Dropbox or Google Drive, so long as you can find a way to save it to the "debatekeeper" directory.
 
