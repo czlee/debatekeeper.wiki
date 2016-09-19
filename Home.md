@@ -6,7 +6,7 @@ This wiki has more information about some features of the app:
 
 - [[Advice for adjudicators]]
 - [[Writing your own custom debate format file]]
-- [[Points of information timer]]
+- [[Points of information timer|Points of information]]
 
 More generally, Debatekeeper does these things:
 
