@@ -14,4 +14,4 @@ I find it most effective to have it not on silent mode, but to turn the volume d
 
 ## 3. Will it drain my battery?
 
-By default, Debatekeeper keeps your screen on while it's running—which will cause your battery to drain faster than usual. It won't make a huge difference, but at tournaments this can add up. If you find it drains the battery too much, you can let your screen go to sleep by unchecking the **Keep screen on** option under **Settings**. (The bells will still ring if not on silent mode and, if you have **Flash screen on**, the screen will still flash white for bell times.)
+By default, Debatekeeper keeps your screen on while it's running—which will cause your battery to drain faster than usual. It won't make a huge difference, but at tournaments this can add up. If you find it drains the battery too much, you can let your screen go to sleep by unchecking the **Keep screen on** option under **Settings**. (The bells will still ring if enabled, and vibration will still happen, but the "flash screen" function won't work.)
