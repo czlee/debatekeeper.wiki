@@ -2,13 +2,20 @@
 
 You can specify your own debate format for Debatekeeper to use.  Debate formats are written in XML, according to the specifications on this page.
 
-You can't edit or create debate formats from _within_ the Debatekeeper app.  You need to write an XML file on your computer, and load it into your phone (_e.g._ via USB).  In future releases I intend to implement a mechanism to easily share custom formats between phones, but not a means of editing them yourself on your phone unless people ask for that feature.
+You need to write an XML file on your computer, and load it into your phone (_e.g._ via USB).  In future versions I intend to implement a mechanism to easily share custom formats between phones, but I don't intend to include a format editor _within_ the app.
 
-The easiest approach is just to look at examples in the [assets/formats folder on github here](https://github.com/czlee/debatekeeper/tree/master/app/src/main/assets/formats), and copy a style that is similar to the one you want to write. The files are quite self-explanatory, though a full specification is below on this page.
+> _Note: The current schema version is 2.0. Schema 1.0 is being phased out, so if you have a schema 1.0 file, you should convert it to a 2.0 file. There's a [Python script in the repository](https://github.com/czlee/debatekeeper/blob/master/misc/convert_to_schema_2.py) that'll help you do that._
 
-The current schema version is 2.0. If you have a schema 1.0 file around, you should convert it to a 2.0 file. There's a [Python script in the repository](https://github.com/czlee/debatekeeper/blob/master/misc/convert_to_schema_2.py) that'll help you do that.
+> _Note: In the user interface we call it a "debate style", and in the source code we call it a "debate format".  On this page I use the terms interchangeably._
 
-_Note: In the user interface we call it a "debate style", and in the source code we call it a "debate format".  On this page I use the terms interchangeably._
+# Quick start
+
+**The easiest approach to creating a custom format** is the following:
+
+1. Go to [formats folder in this repository](https://github.com/czlee/debatekeeper/tree/master/app/src/main/assets/formats).
+2. Copy the file for the style that is the most similar to yours. Save it as _your-format-name.xml_.
+3. Edit it in your favourite XML or text editor (_e.g._ Notepad, Sublime Text). The files are quite self-explanatory, so for small changes, it should be obvious what to do. A [full specification is below](#what-goes-in-the-xml-file).
+4. Create a folder called **debatekeeper** in your phone's external storage, and put your new file there. See [the below section on where to put the file](#where-to-put-the-file) for details.
 
 # Where to put the file
 
