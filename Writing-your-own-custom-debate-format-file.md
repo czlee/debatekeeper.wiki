@@ -51,6 +51,12 @@ When Debatekeeper sees a file that is newer than the app version supports, the u
 
 Write the name of the debate style here, _e.g._ "British Parliamentary".
 
+``` xml
+<short-name>...</short-name>
+```
+
+This is a shorter name that's used in the title bar of the main screen. It should be used if the full name of the format is too long to fit, and if used, it should be a common short name for the format. For example, "American Parliamentary" shortens to "APDA". If the full name fits into the title bar while most phones are in portrait orientation, this should be omitted, so for example "Asian Parliamentary" is not shortened. If omitted, it defaults to what was in the `<name>...</name>` element.
+
 ## Information section
 
 ``` xml
