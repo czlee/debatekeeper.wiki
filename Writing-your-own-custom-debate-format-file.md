@@ -1,10 +1,16 @@
+-------------------------------
+
+_This page reflects schema version 2.2, which will be supported by an upcoming release of Debatekeeper. Schema 2.2 is backwards-compatible with schema 2.1, but Debatekeeper will ask if you want to update the app, and the update isn't yet available. The only difference is the `<version>` element, so just exclude that and bump your file down to schema version 2.1 in the meantime. Submissions to the [new repository](https://github.com/czlee/debatekeeper-formats) should contain the `<version>` element and be marked as schema version 2.2._
+
+-------------------------------
+
 **Debatekeeper can time according to any format you like—not just the styles that come built in to the app.**
 
 You can specify your own debate format for Debatekeeper to use.  Debate formats are written in XML, according to the specifications on this page.
 
 You need to write an XML file on your computer, and load it into your phone (_e.g._ via USB).  In future versions I intend to implement a mechanism to easily share custom formats between phones, but I don't intend to include a format editor _within_ the app.
 
-> _Note: The current schema version is 2.1. Support for schema 1.0 will be removed in the next version of Debatekeeper, so if you have a schema 1.0 file, you should convert it to a 2.1 file. There's a [Python script in the repository](https://github.com/czlee/debatekeeper/blob/master/misc/convert_to_schema_2.py) that'll help you do that._
+> _Note: The current schema version is 2.2. Support for schema 1.0 will be removed in the next version of Debatekeeper, so if you have a schema 1.0 file, you should convert it to a 2.2 file. There's a [Python script in the repository](https://github.com/czlee/debatekeeper/blob/master/misc/convert_to_schema_2.py) that'll help you do that._
 
 > _Note: In the user interface we call it a "debate style", and in the source code we call it a "debate format".  On this page I use the terms interchangeably._
 
@@ -34,12 +40,12 @@ _**Note:** Element names and attribute names **are** case-sensitive. All are in 
 ## Root element
 
 ``` xml
-<debate-format schema-version="2.1">...</debate-format>
+<debate-format schema-version="2.2">...</debate-format>
 ```
 
 This is the root element of the XML file. Everything goes between these tags.
 
-- `schema-version` is the version number of the schema this file uses. The current version is 2.1.
+- `schema-version` is the version number of the schema this file uses. The current version is 2.2.
 
 ## Name of debate style
 
