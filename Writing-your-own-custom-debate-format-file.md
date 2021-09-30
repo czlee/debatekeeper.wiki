@@ -12,20 +12,20 @@ You need to write an XML file on your computer, and load it into your phone (_e.
 
 **The easiest approach to creating a custom format** is the following:
 
-1. Go to [formats folder in this repository](https://github.com/czlee/debatekeeper/tree/master/app/src/main/assets/formats).
+1. Go to [formats folder in the official formats repository](https://github.com/czlee/debatekeeper-formats/tree/main/formats).
 2. Copy the file for the style that is the most similar to yours. Save it as _your-format-name.xml_.
-3. Edit it in your favourite XML or text editor (_e.g._ Notepad, Sublime Text). The files are quite self-explanatory, so for small changes, it should be obvious what to do. A [full specification is below](#what-goes-in-the-xml-file).
-4. Create a folder called **debatekeeper** in your phone's external storage, and put your new file there. See [the below section on where to put the file](#where-to-put-the-file) for details.
+3. Edit it in your favourite XML or text editor. The files are quite self-explanatory, so for small changes, it should be obvious what to do. A [full specification is below](#what-goes-in-the-xml-file).
+4. Send it to yourself and open it on your phone. Debatekeeper will ask you whether you want to import it.
 
 # Where to put the file
+
+_Warning: This is changing in an upcoming version of Debatekeeper!_
 
 You should create a directory called **debatekeeper** in (the root directory of) your phone, and place the XML file in there. It must have the file extension **.xml**.  If you give your file the same name as one of the built-in styles, then your custom file will override the built-in style. Otherwise, Debatekeeper will just add it to the list.
 
 The easiest way to do this is with a USB cable and your computer. But you could also e-mail it to yourself or load it in through cloud storage like Dropbox or Google Drive, so long as you can find a way to save it to the "debatekeeper" directory.
 
-## Want to contribute your debate format to the official release?
-
-I don't know about all the different debate styles in the world, so I (and many users, I'm sure) would be grateful to people who can help me include more.  Instructions for contributing debate formats are [in the repository readme file](https://github.com/czlee/debatekeeper#adding-debate-styles).
+**Want to contribute your debate format to the official release?** Please do! Submit it to the [official debate formats repository](https://github.com/czlee/debatekeeper-formats).
 
 # What goes in the XML file
 
@@ -34,14 +34,12 @@ _**Note:** Element names and attribute names **are** case-sensitive. All are in 
 ## Root element
 
 ``` xml
-<debate-format schema-version="2.0">...</debate-format>
+<debate-format schema-version="2.1">...</debate-format>
 ```
 
 This is the root element of the XML file. Everything goes between these tags.
 
-- `schema-version` is the version number of the schema this file uses. The current version is 2.0.
-
-When Debatekeeper sees a file that is newer than the app version supports, the user is prompted to upgrade the app. However, this unfortunately doesn't work with the upgrade to 2.0 because I also changed the root element name, so app versions 0.10 and earlier will just ignore schema 2.0 files. You should advise users of your file to upgrade to the latest version.
+- `schema-version` is the version number of the schema this file uses. The current version is 2.1.
 
 ## Name of debate style
 
@@ -55,7 +53,13 @@ Write the name of the debate style here, _e.g._ "British Parliamentary".
 <short-name>...</short-name>
 ```
 
-_New in schema version 2.1, used in app version 1.2, currently in beta._ This is a shorter name that's used in the title bar of the main screen. It should be used if the full name of the format is too long to fit, and if used, it should be a common short name for the format. For example, "American Parliamentary" shortens to "APDA". If the full name fits into the title bar while most phones are in portrait orientation, this should be omitted, so for example "Asian Parliamentary" is not shortened. If omitted, it defaults to what was in the `<name>...</name>` element.
+_New in schema version 2.1._ This is a shorter name that's used in the title bar of the main screen. It should be used if the full name of the format is too long to fit, and if used, it should be a common short name for the format. For example, "American Parliamentary" shortens to "APDA". If the full name fits into the title bar while most phones are in portrait orientation, this should be omitted, so for example "Asian Parliamentary" is not shortened. If omitted, it defaults to what was in the `<name>...</name>` element.
+
+```xml
+<version>...</version>
+```
+
+_New in schema version 2.2 (Debatekeeper version 1.3)._ This version number must be an integer, like "1" (not "1.0"). It's used by the [online repository](https://github.com/czlee/debatekeeper-formats) to check whether an update is available, _i.e._ whether the version in the repository is newer than the version stored on the user's device. The first version should be "1", and it should be incremented whenever a new version is submitted to the online repository.
 
 ## Information section
 
