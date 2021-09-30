@@ -189,7 +189,7 @@ The built-in period types are:
 - `warning`, which is an orange background and should be used after a warning bell is rung.
 - `overtime`, which is a red background and should be (explicitly) used after the finish bell is rung. Note that Debatekeeper does not use this period automatically for finish bells; it does, however, colour the time text light red when in overtime regardless of the active period type.
 
-The built-in period types are specified in an [XML file in the source](https://github.com/czlee/debatekeeper/blob/master/assets/periods.xml), if you want to see what they look like. If these aren't enough for you, you can always add your own [custom period types](#custom-period-types).
+The built-in period types are specified in an [XML file in the source](https://github.com/czlee/debatekeeper/blob/master/app/src/main/assets/periods.xml), if you want to see what they look like. If these aren't enough for you, you can always add your own [custom period types](#custom-period-types).
 
 ## Listing the speeches
 
