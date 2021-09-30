@@ -1,3 +1,7 @@
+_The information on this page is now outdated, and the app no longer links to it. It's still true that the POI button just starts a 15-second countdown, but since it seems to have gone fine so far, I don't have any plans to change this._
+
+-----------------------
+
 In Debatekeeper version 0.7, I added a timer for points of information. It's quite primitive at the moment: When you press the **POI** button, it starts a 15-second countdown. The countdown stops and resets if you press the button again, or if it's allowed to run down to zero, then it flashes the screen blue and/or vibrates the phone after 15 seconds elapses.
 
 At the moment, you can't edit the POI length (i.e. it's set at 15 seconds). You also can't get it to make a sound (like a buzzer or bell). I haven't done this because I don't know what will be useful. This is where you come in. **I need your feedback.**
