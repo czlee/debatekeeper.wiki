@@ -34,6 +34,8 @@ How can I reset the formats I have?
 
 If you delete all formats from Debatekeeper, and then close and reopen the app, Debatekeeper will think you're starting anew. So it'll copy Asians, Australs, BP and WSDC over, and check the legacy directory again to see if it finds any custom formats.
 
+> If you have a lot of formats, a quick way to delete them all might be to find the new formats location (not the legacy `debatekeeper` directory!) in Files Manager and perform the select-all deletion there.
+
 **However,** if you've uninstalled and reinstalled Debatekeeper, then the app will *not* prompt you to copy custom files from the legacy directory. This is because the app doesn't have permission to access external storage—and Debatekeeper no longer asks for this permission, because it no longer needs it. If you've uninstalled and reinstalled Debatekeeper, or otherwise revoked storage permissions from it, you'll need import each of your custom formats into Debatekeeper by opening it on your phone.
 
 Why the change?
