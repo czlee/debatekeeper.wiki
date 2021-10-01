@@ -1,6 +1,14 @@
+-------------------------------
+
+_Wait! This information relates to version 1.3, which hasn't yet been released. If you're reading this, you're a bit early! Think of this as a preview of what's to come._
+
+-------------------------------
+
+You're probably here because you've just been prompted to copy your custom formats to a new location!
+
 If you had custom formats for Debatekeeper prior to version 1.3 (yet to be released), here's what you need to know about how they're changing.
 
-The main thing is that **custom formats are no longer stored in the `debatekeeper` directory.** Instead, they're now stored on a scoped "app-specific" directory on your phone. This directory is managed by Android, and will be deleted if you uninstall Debatekeeper.
+The main change is that **custom formats are no longer stored in the `debatekeeper` directory.** Instead, they're now stored on a scoped "app-specific" directory on your phone. This directory is managed by Android, and will be deleted if you uninstall Debatekeeper.
 
 This has a few consequences:
 
@@ -10,7 +18,7 @@ This has a few consequences:
 
 2. **You can delete the (legacy) `debatekeeper` directory from your phone.**
 
-   After Debatekeeper copies your files from the legacy location to the new location, it will never need to look in the legacy location. You can (and should) delete that directory, after making sure you have a copy of those files somewhere else.
+   After Debatekeeper copies your files from the legacy location to the new location, it will never need to look in the legacy location. First, make sure that all your custom formats work in Debatekeeper. If they do, then you can (and should) delete the legacy `debatekeeper` directory, after making sure you have a copy of those files somewhere else (as discussed above).
 
 Thirdly, this change allowed me to simplify how formats are managed a little:
 
