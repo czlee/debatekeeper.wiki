@@ -5,8 +5,12 @@ Debatekeeper supports most major parliamentary styles of debating, including Bri
 This wiki has more information about some features of the app:
 
 - [[Advice for adjudicators]]
+- [[Debate format files]]
 - [[Writing your own custom debate format file]]
-- [[Points of information timer|Points of information]]
+
+Also, some transitional information for users who have recently upgraded to version 1.3:
+
+- [[Custom format changes in version 1.3]]
 
 More generally, Debatekeeper does these things:
 
