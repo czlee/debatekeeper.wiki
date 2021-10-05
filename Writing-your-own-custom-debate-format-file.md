@@ -29,9 +29,11 @@ You need to write an XML file on your computer, and load it into your phone (_e.
 
 _Warning: This is changing in an upcoming version of Debatekeeper!_
 
-You should create a directory called **debatekeeper** in (the root directory of) your phone, and place the XML file in there. It must have the file extension **.xml**.  If you give your file the same name as one of the built-in styles, then your custom file will override the built-in style. Otherwise, Debatekeeper will just add it to the list.
+**Debatekeeper version 1.2 (most people):** You should create a directory called **debatekeeper** in (the root directory of) your phone, and place the XML file in there. It must have the file extension **.xml**.  If you give your file the same name as one of the built-in styles, then your custom file will override the built-in style. Otherwise, Debatekeeper will just add it to the list.
 
 The easiest way to do this is with a USB cable and your computer. But you could also e-mail it to yourself or load it in through cloud storage like Dropbox or Google Drive, so long as you can find a way to save it to the "debatekeeper" directory.
+
+**Debatekeeper version 1.3 (beta):** Just open the XML file on your phone. Your phone should send it to Debatekeeper, which will import it, _i.e._ save it in its own directory. This is an Android-managed location that will be deleted if you uninstall Debatekeeper, so be sure to keep a copy of the XML file somewhere else as well. (It is possible to access the Android-managed location—see [Custom format changes in version 1.3](https://github.com/czlee/debatekeeper/wiki/Custom-format-changes-in-version-1.3).)
 
 **Want to contribute your debate format to the official release?** Please do! Submit it to the [official debate formats repository](https://github.com/czlee/debatekeeper-formats).
 
