@@ -67,11 +67,15 @@ _New in schema version 2.1._ This is a shorter name that's used in the title bar
 
 > _New in schema version 2.2:_ This element supports translations. To support multiple languages, include this element multiple times, with the `xml:lang` attribute in each one. See the [multilingual formats section](#Multilingual-formats) for more details. See the [bp.xml file](https://github.com/czlee/debatekeeper/blob/master/app/src/main/assets/formats/bp.xml) for an example.
 
+## Version of file
+
 ```xml
 <version>...</version>
 ```
 
 _New in schema version 2.2._ This version number must be an integer, like "1" (not "1.0"). It's used by the [online repository](https://github.com/czlee/debatekeeper-formats) to check whether an update is available, _i.e._ whether the version in the repository is newer than the version stored on the user's device. The first version should be "1", and it should be incremented whenever a new version is submitted to the online repository.
+
+## Languages supported
 
 ```xml
 <languages>
