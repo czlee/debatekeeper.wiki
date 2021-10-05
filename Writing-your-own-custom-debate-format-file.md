@@ -2,6 +2,8 @@
 
 _This page reflects schema version 2.2, which will be supported by an upcoming release of Debatekeeper. Schema 2.2 is backwards-compatible with schema 2.1, but Debatekeeper will ask if you want to update the app, and the update isn't yet available. The only difference is the `<version>` element, so just exclude that and bump your file down to schema version 2.1 in the meantime. Submissions to the [new repository](https://github.com/czlee/debatekeeper-formats) should contain the `<version>` element and be marked as schema version 2.2._
 
+_(Schema 2.2 also includes multilingual support, but it's backwards-compatible, in that if languages are all omitted it's still a valid file.)_
+
 -------------------------------
 
 **Debatekeeper can time according to any format you like—not just the styles that come built in to the app.**
@@ -55,6 +57,8 @@ This is the root element of the XML file. Everything goes between these tags.
 
 Write the name of the debate style here, _e.g._ "British Parliamentary".
 
+> _New in schema version 2.2:_ This element supports translations. To support multiple languages, include this element multiple times, with the `xml:lang` attribute in each one. See the [multilingual formats section](#Multilingual-formats) for more details. See the [bp.xml file](https://github.com/czlee/debatekeeper/blob/master/app/src/main/assets/formats/bp.xml) for an example.
+
 ``` xml
 <short-name>...</short-name>
 ```
@@ -65,7 +69,18 @@ _New in schema version 2.1._ This is a shorter name that's used in the title bar
 <version>...</version>
 ```
 
-_New in schema version 2.2 (Debatekeeper version 1.3)._ This version number must be an integer, like "1" (not "1.0"). It's used by the [online repository](https://github.com/czlee/debatekeeper-formats) to check whether an update is available, _i.e._ whether the version in the repository is newer than the version stored on the user's device. The first version should be "1", and it should be incremented whenever a new version is submitted to the online repository.
+_New in schema version 2.2._ This version number must be an integer, like "1" (not "1.0"). It's used by the [online repository](https://github.com/czlee/debatekeeper-formats) to check whether an update is available, _i.e._ whether the version in the repository is newer than the version stored on the user's device. The first version should be "1", and it should be incremented whenever a new version is submitted to the online repository.
+
+```xml
+<languages>
+    <language>...</language>
+    <language>...</language>
+</languages>
+```
+
+_Optional, new in schema version 2.2._ A list of languages supported by the file. This must be specified for all files that support two or more languages. The text in the `<language>` elements must be a language code as defined by BCP 47 language tag. These should be specified in order of preference. For example, if the format has a "native" language (_e.g._, English for British Parliamentary; German for Open Parliamentary), that should be specified first.
+
+See the [multilingual formats section](#Multilingual-formats) for more details. See the [bp.xml file](https://github.com/czlee/debatekeeper/blob/master/app/src/main/assets/formats/bp.xml) for an example.
 
 ## Information section
 
@@ -95,6 +110,8 @@ The information between these tags is displayed in the debate styles list. There
 - `<description>...</description>`
   
   A very short description of the style, no more than about a dozen words. You should basically just include speech times and key features like whether POIs are allowed, similarly to the default styles. Don't make it too long; you don't want it to clutter the styles screen!
+
+> _New in schema version 2.2:_ The `<info>` element supports translations. To support multiple languages, include the entire `<info>` element (and its subelements) multiple times, with the `xml:lang` attribute in each one. Do _not_ include the `xml:lang` attribute on the subelements. See the [multilingual formats section](#Multilingual-formats) for more details. See the [bp.xml file](https://github.com/czlee/debatekeeper/blob/master/app/src/main/assets/formats/bp.xml) for an example.
 
 ## Custom period types
 
@@ -128,9 +145,13 @@ Use one of these elements for each custom period type you need to define. The <p
 
   A human-readable name for your period type. This isn't currently used, but it's still mandatory. In the future it may be used to allow users to customise period type colours themselves.
 
+  > _New in schema version 2.2:_ This element supports translations. To support multiple languages, include this element multiple times, with the `xml:lang` attribute in each one. See the [multilingual formats section](#Multilingual-formats) for more details. See the [bp.xml file](https://github.com/czlee/debatekeeper/blob/master/app/src/main/assets/formats/bp.xml) for an example.
+
 - `<display>...</display>`
 
   The phrase that gets displayed on the screen during periods of this type. If blank, nothing is displayed. If omitted, whatever was written there in the previous period stays there. (Note that blank and omitted are not the same thing.)
+
+  > _New in schema version 2.2:_ This element supports translations. To support multiple languages, include this element multiple times, with the `xml:lang` attribute in each one. See the [multilingual formats section](#Multilingual-formats) for more details. See the [bp.xml file](https://github.com/czlee/debatekeeper/blob/master/app/src/main/assets/formats/bp.xml) for an example.
 
 - `<default-bgcolor>...</default-bgcolor>`
 
@@ -160,7 +181,8 @@ Use this element when the preparation time is controlled by the chair. The only 
 ## Definitions of speech types
 
 ``` xml
-<speech-type ref="something" length="7:00" first-period="firstmin">;
+<speech-type ref="something" length="7:00" first-period="firstmin">
+    <name>...</name>
     <bell .../>
     <bell .../>
 </speech-type>
@@ -175,6 +197,16 @@ Every speech type must have at least a `<bell>` element that is at the finish ti
 - `length` is the length of this speech, either in m:ss format or as a single number of seconds.
 
 - `first-period`, optional but recommended, is the reference of period type that this speech type should use at the beginning of the speech.
+
+``` xml
+<name xml:lang="en">...</name>
+```
+
+_Optional, new in schema version 2.2:_ Names of speech types are optional. If omitted, the `ref` attribute will be used instead. The main purpose of this element is to support translations in the format info screen.
+
+> To support multiple languages, include this element multiple times, with the `xml:lang` attribute in each one. See the [multilingual formats section](#Multilingual-formats) for more details. See the [bp.xml file](https://github.com/czlee/debatekeeper/blob/master/app/src/main/assets/formats/bp.xml) for an example.
+
+Note: All `<name>` elements must come before all `<bell>` elements.
 
 ``` xml
 <bell time="6:00" number="1" next-period="warning" />
@@ -217,4 +249,39 @@ All speeches go between these two tags.
 There should be one of these elements for each speech.  Both the `type` attribute and the `<name>` element are mandatory.
 
 - `<name>...</name>` is the human-readable name of the speech, for example, "1st Affirmative", "Leader of the Opposition's Rebuttal"
+  
+  > _New in schema version 2.2:_ This element supports translations. To support multiple languages, include this element multiple times, with the `xml:lang` attribute in each one. See the [multilingual formats section](#Multilingual-formats) for more details. See the [bp.xml file](https://github.com/czlee/debatekeeper/blob/master/app/src/main/assets/formats/bp.xml) for an example.
+
 - `type` is the reference of the speech-type of this speech
+
+# Multilingual formats
+
+_New in schema version 2.2._
+
+If a format is practised in multiple languages, or if the format should be translated into the user's language, the human-readable elements in format files can be specified in multiple languages. Where this is done, only one language will be shown to the user, so the different versions should all be translations of each other.
+
+To support multiple languages, a file should:
+
+1. Declare the languages it supports in the `<languages>...</languages>` element (see above).
+2. Provide translations of all human-readable strings into each of those languages, using the `xml:lang` attribute.
+
+Languages are specified as BCP 47 language tags. Type "BCP 47" into your favourite search engine to learn more. To give some common examples: English is `en`, Spanish is `es`, German is `de`, Chinese is `zh`, French is `fr`, Arabic is `ar`.
+
+It is not necessary to declare the `xml` namespace. Where multiple translations of a text element are provided, those elements should all be next to each other in the file.
+
+For example, the [bp.xml file](https://github.com/czlee/debatekeeper/blob/master/app/src/main/assets/formats/bp.xml) includes:
+``` xml
+  <name xml:lang="en">British Parliamentary</name>
+  <name xml:lang="es">Parlamentario Británico</name>
+  <version>1</version>
+  <languages>
+    <language>en</language>
+    <language>es</language>
+  </languages>
+```
+
+For the `<info>...</info>` element, the `<info>` element should carry the `xml:lang` attribute. Its subelements, like `<region>`, should not specify the `xml:lang` attribute, because it's implied by its parent `<info>`.
+
+For all other elements with human-readable text, like `<name>` and `<display>`, the `xml:lang` attribute should be included in that element.
+
+It makes sense for the languages provided to be consistent throughout the file, and the [official online repository](https://github.com/czlee/debatekeeper-formats) enforces this. However, if a particular string is missing a language or has an extraneous one, Debatekeeper will still figure out what to do with it silently by choosing the best option among those available.
