@@ -65,6 +65,8 @@ Write the name of the debate style here, _e.g._ "British Parliamentary".
 
 _New in schema version 2.1._ This is a shorter name that's used in the title bar of the main screen. It should be used if the full name of the format is too long to fit, and if used, it should be a common short name for the format. For example, "American Parliamentary" shortens to "APDA". If the full name fits into the title bar while most phones are in portrait orientation, this should be omitted, so for example "Asian Parliamentary" is not shortened. If omitted, it defaults to what was in the `<name>...</name>` element.
 
+> _New in schema version 2.2:_ This element supports translations. To support multiple languages, include this element multiple times, with the `xml:lang` attribute in each one. See the [multilingual formats section](#Multilingual-formats) for more details. See the [bp.xml file](https://github.com/czlee/debatekeeper/blob/master/app/src/main/assets/formats/bp.xml) for an example.
+
 ```xml
 <version>...</version>
 ```
@@ -111,7 +113,7 @@ The information between these tags is displayed in the debate styles list. There
   
   A very short description of the style, no more than about a dozen words. You should basically just include speech times and key features like whether POIs are allowed, similarly to the default styles. Don't make it too long; you don't want it to clutter the styles screen!
 
-> _New in schema version 2.2:_ The `<info>` element supports translations. To support multiple languages, include the entire `<info>` element (and its subelements) multiple times, with the `xml:lang` attribute in each one. Do _not_ include the `xml:lang` attribute on the subelements. See the [multilingual formats section](#Multilingual-formats) for more details. See the [bp.xml file](https://github.com/czlee/debatekeeper/blob/master/app/src/main/assets/formats/bp.xml) for an example.
+> _New in schema version 2.2:_ The `<info>` element supports translations. To support multiple languages, include the entire `<info>` element (and its subelements) multiple times, with the `xml:lang` attribute in each one. Do _not_ include the `xml:lang` attribute in the subelements. See the [multilingual formats section](#Multilingual-formats) for more details. See the [bp.xml file](https://github.com/czlee/debatekeeper/blob/master/app/src/main/assets/formats/bp.xml) for an example.
 
 ## Custom period types
 
