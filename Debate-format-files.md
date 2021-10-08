@@ -1,6 +1,6 @@
 -------------------------------------------
 
-_Wait! This information relates to version 1.3, which hasn't yet been released. If you're reading this, you're a bit early! Think of this as a preview of what's to come._
+_Note: Version 1.3 is currently in beta, so this information isn't yet applicable to most users. If you'd like to see the beta preview, you can [join the beta testing programme here](https://play.google.com/apps/testing/net.czlee.debatekeeper)._
 
 -------------------------------------------
 
