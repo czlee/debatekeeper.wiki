@@ -1,8 +1,10 @@
 -------------------------------
 
-_This page reflects schema version 2.2, which will be supported by an upcoming release of Debatekeeper. Schema 2.2 is backwards-compatible with schema 2.1, but Debatekeeper will ask if you want to update the app, and the update isn't yet available. The only difference is the `<version>` element, so just exclude that and bump your file down to schema version 2.1 in the meantime. Submissions to the [new repository](https://github.com/czlee/debatekeeper-formats) should contain the `<version>` element and be marked as schema version 2.2._
+_This page reflects schema version 2.2, which will be supported by Debatekeeper version 1.3, which is currently in beta. Schema 2.2 is backwards-compatible with schema 2.1, but Debatekeeper will ask if you want to update the app, and the update isn't yet available. The only difference is the `<version>` element, so just exclude that and bump your file down to schema version 2.1 in the meantime. Submissions to the [new repository](https://github.com/czlee/debatekeeper-formats) should contain the `<version>` element and be marked as schema version 2.2._
 
 _(Schema 2.2 also includes multilingual support, but it's backwards-compatible, in that if languages are all omitted it's still a valid file.)_
+
+_If you'd like to see the beta preview, you can [join the beta testing programme here](https://play.google.com/apps/testing/net.czlee.debatekeeper)._
 
 -------------------------------
 
