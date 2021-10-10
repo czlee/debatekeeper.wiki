@@ -12,7 +12,9 @@ You can get debate formats by either:
 
 To **download** other formats, look for this icon on the debate styles screen: ![search online icon](images/outline_travel_explore_black_24dp.png)
 
-To **import** a format, just open the XML file for the format on your phone. Your phone will send it to Debatekeeper (or give you the option to do so).
+To **import** a format, find "Import file" on the options menu ("⋮") on the debate styles screen, and select the file you wish to import.
+
+> Alternatively, to import a format, you can just open the XML file for the format on your device, which should send it to Debatekeeper.
 
 If you can't find your format in the repository, you can write your own and import it into Debatekeeper. Debate formats are written in XML, according to the specifications on [this page](Writing-your-own-custom-debate-format-file). The fastest way to create a format is to grab an [existing format file](https://github.com/czlee/debatekeeper-formats/tree/main/formats) and modify it.
 
