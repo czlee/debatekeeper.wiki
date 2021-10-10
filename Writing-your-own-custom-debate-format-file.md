@@ -35,7 +35,9 @@ _Warning: This is changing in an upcoming version of Debatekeeper!_
 
 The easiest way to do this is with a USB cable and your computer. But you could also e-mail it to yourself or load it in through cloud storage like Dropbox or Google Drive, so long as you can find a way to save it to the "debatekeeper" directory.
 
-**Debatekeeper version 1.3 (beta):** Just open the XML file on your phone. Your phone should send it to Debatekeeper, which will import it, _i.e._ save it in its own directory. This is an Android-managed location that will be deleted if you uninstall Debatekeeper, so be sure to keep a copy of the XML file somewhere else as well. (It is possible to access the Android-managed location—see [Custom format changes in version 1.3](https://github.com/czlee/debatekeeper/wiki/Custom-format-changes-in-version-1.3).)
+**Debatekeeper version 1.3 (beta):** From the Styles screen, click on "Import file" in the options menu (the "⋮" in the top-right), and select your file. Alternatively, you might be able to just open the XML file on your phone.
+
+When Debatekeeper 1.3 imports a file, it saves it in an Android-managed location. This will be deleted if you uninstall Debatekeeper, so be sure to keep a copy of the XML file somewhere else as well. (It is possible to access the Android-managed location—see [Custom format changes in version 1.3](https://github.com/czlee/debatekeeper/wiki/Custom-format-changes-in-version-1.3).)
 
 **Want to contribute your debate format to the official release?** Please do! Submit it to the [official debate formats repository](https://github.com/czlee/debatekeeper-formats).
 
