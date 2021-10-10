@@ -22,7 +22,7 @@ You need to write an XML file on your computer, and load it into your phone (_e.
 
 **The easiest approach to creating a custom format** is the following:
 
-1. Go to [formats folder in the official formats repository](https://github.com/czlee/debatekeeper-formats/tree/main/formats).
+1. Go to [formats folder in the official formats repository](https://github.com/czlee/debatekeeper-formats/tree/main/v1/formats).
 2. Copy the file for the style that is the most similar to yours. Save it as _your-format-name.xml_.
 3. Edit it in your favourite XML or text editor. The files are quite self-explanatory, so for small changes, it should be obvious what to do. A [full specification is below](#what-goes-in-the-xml-file).
 4. Send it to yourself and open it on your phone. Debatekeeper will ask you whether you want to import it.
