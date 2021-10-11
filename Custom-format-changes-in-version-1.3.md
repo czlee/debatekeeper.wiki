@@ -40,11 +40,13 @@ I can't tell you where it is, though, because it varies by device. Try looking f
 How can I reset the formats I have?
 -----------------------------------
 
-If you delete all formats from Debatekeeper, and then close and reopen the app, Debatekeeper will think you're starting anew. So it'll copy Asians, Australs, BP and WSDC over, and check the legacy directory again to see if it finds any custom formats.
+If you delete all formats from Debatekeeper, and then close and reopen the app, Debatekeeper will think you're starting anew. So it'll copy Asians, Australs, BP and WSDC over, and, if it has external storage permissions from before version 1.3, it'll check the legacy directory again to see if it finds any custom formats.
 
 > If you have a lot of formats, a quick way to delete them all might be to find the new formats location (not the legacy `debatekeeper` directory!) in Files Manager and perform the select-all deletion there.
 
-**However,** if you've uninstalled and reinstalled Debatekeeper, then the app will *not* prompt you to copy custom files from the legacy directory. This is because the app doesn't have permission to access external storage—and Debatekeeper no longer asks for this permission, because it no longer needs it. If you've uninstalled and reinstalled Debatekeeper, or otherwise revoked storage permissions from it, you'll need import each of your custom formats into Debatekeeper by opening it on your phone.
+**However,** if you've uninstalled and reinstalled Debatekeeper, then the app will *not* prompt you to copy custom files from the legacy directory. This is because the app doesn't have permission to access external storage—and Debatekeeper no longer asks for this permission, because it no longer needs it. Similarly, **avoid** clearing app data via application settings. Clearing data from an app on Android also clears permissions, and—as just described—Debatekeeper no longer asks for external storage access.
+
+Once you've uninstalled the app, cleared app data or otherwise revoked storage permissions, it's not possible to bring up the legacy formats prompt again. If you've done so and need to restore formats from your legacy location, you'll need to either import them into Debatekeeper one by one, or copy them all into the new location using Files Manager (or similar).
 
 Why the change?
 ---------------
