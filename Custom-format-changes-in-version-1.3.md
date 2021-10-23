@@ -1,9 +1,3 @@
--------------------------------
-
-_Note: Version 1.3 is currently in beta, so this information isn't yet applicable to most users. If you'd like to see the beta preview, you can [join the beta testing programme here](https://play.google.com/apps/testing/net.czlee.debatekeeper)._
-
--------------------------------
-
 You're probably here because you've just been prompted to copy your custom formats to a new location!
 
 If you had custom formats for Debatekeeper prior to version 1.3 (yet to be released), here's what you need to know about how they're changing.
