@@ -1,9 +1,3 @@
--------------------------------------------
-
-_Note: Version 1.3 is currently in beta, so this information isn't yet applicable to most users. If you'd like to see the beta preview, you can [join the beta testing programme here](https://play.google.com/apps/testing/net.czlee.debatekeeper)._
-
--------------------------------------------
-
 **Debatekeeper can time according to any format you like—not just the styles included in the app.**
 
 You can get debate formats by either:
