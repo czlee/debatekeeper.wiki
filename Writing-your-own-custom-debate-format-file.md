@@ -1,12 +1,16 @@
 **Debatekeeper can time according to any format you like—not just the styles that come built in to the app.**
 
-You can specify your own debate format for Debatekeeper to use.  Debate formats are written in XML, according to the specifications on this page.
-
-You need to write an XML file on your computer, and load it into your phone (_e.g._ via USB).  In future versions I intend to implement a mechanism to easily share custom formats between phones, but I don't intend to include a format editor _within_ the app.
+You can specify your own debate format for Debatekeeper to use.  Debate formats are written in XML, according to the specifications on this page. You need to write an XML file on your computer, and then import it into Debatekeeper on your phone/tablet.
 
 > _Note: In the user interface we call it a "debate style", and in the source code we call it a "debate format".  On this page I use the terms interchangeably._
 
 > Version information: This page reflects Debatekeeper version 1.3, which was released in October 2021. The current schema version is 2.2. Schema version 1.0 is no longer supported.
+
+Contents:
+- [Quick start](#Quick-start)
+- [How to import the file into Debatekeeper](#How-to-import-the-file-into-Debatekeeper)
+- [XML schema specification](#XML-schema-specification)
+- [Multilingual formats](#Multilingual-formats)
 
 # Quick start
 
@@ -17,7 +21,7 @@ You need to write an XML file on your computer, and load it into your phone (_e.
 3. Edit it in your favourite XML or text editor. The files are quite self-explanatory, so for small changes, it should be obvious what to do. A [full specification is below](#what-goes-in-the-xml-file).
 4. Send it to yourself and open it on your phone. Debatekeeper will ask you whether you want to import it.
 
-# Where to put the file
+# How to import the file into Debatekeeper
 
 From the Styles screen, click on "Import file" in the options menu (the "⋮" in the top-right), and select your file. Alternatively, you might be able to just open the XML file on your phone.
 
@@ -25,7 +29,7 @@ When Debatekeeper 1.3 imports a file, it saves it in an Android-managed location
 
 **Want to contribute your debate format to the official release?** Please do! Submit it to the [official debate formats repository](https://github.com/czlee/debatekeeper-formats).
 
-# What goes in the XML file
+# XML schema specification
 
 _**Note:** Element names and attribute names **are** case-sensitive. All are in lower case. Mind the hyphens—they're important too!_
 
