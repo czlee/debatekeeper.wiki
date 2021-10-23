@@ -11,17 +11,3 @@ This wiki has more information about some features of the app:
 Also, some transitional information for users who have recently upgraded to version 1.3:
 
 - [[Custom format changes in version 1.3]]
-
-More generally, Debatekeeper does these things:
-
-- Rings bells automatically at the correct times
-- Can vibrate and/or flash the screen at bell times
-- Configurable preparation timer
-- Configurable overtime bells
-- Points of information timer (15 seconds)
-- Supports most parliamentary styles
-- Supports user-defined debate styles
-- Browse through summaries of available styles
-- Includes two “test formats” with 15-20 second “speeches” for you to try it out
-- Counts up or down according to user preference
-- Screen stays on and dimmed while timer running (you can turn this off though)
