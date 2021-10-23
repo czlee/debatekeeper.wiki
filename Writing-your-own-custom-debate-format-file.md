@@ -1,4 +1,4 @@
-**Debatekeeper can time according to any format you like—not just the styles that come built in to the app.**
+**Can't find your debate format in Debatekeeper? You can write your own format file for Debatekeeper to use.**
 
 You can specify your own debate format for Debatekeeper to use.  Debate formats are written in XML, according to the specifications on this page. You need to write an XML file on your computer, and then import it into Debatekeeper on your phone/tablet.
 
