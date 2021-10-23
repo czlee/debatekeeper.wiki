@@ -1,22 +1,12 @@
--------------------------------
-
-_This page reflects schema version 2.2, which will be supported by Debatekeeper version 1.3, which is currently in beta. Schema 2.2 is backwards-compatible with schema 2.1, but Debatekeeper will ask if you want to update the app, and the update isn't yet available. The only difference is the `<version>` element, so just exclude that and bump your file down to schema version 2.1 in the meantime. Submissions to the [new repository](https://github.com/czlee/debatekeeper-formats) should contain the `<version>` element and be marked as schema version 2.2._
-
-_(Schema 2.2 also includes multilingual support, but it's backwards-compatible, in that if languages are all omitted it's still a valid file.)_
-
-_If you'd like to see the beta preview, you can [join the beta testing programme here](https://play.google.com/apps/testing/net.czlee.debatekeeper)._
-
--------------------------------
-
 **Debatekeeper can time according to any format you like—not just the styles that come built in to the app.**
 
 You can specify your own debate format for Debatekeeper to use.  Debate formats are written in XML, according to the specifications on this page.
 
 You need to write an XML file on your computer, and load it into your phone (_e.g._ via USB).  In future versions I intend to implement a mechanism to easily share custom formats between phones, but I don't intend to include a format editor _within_ the app.
 
-> _Note: The current schema version is 2.2. Support for schema 1.0 will be removed in the next version of Debatekeeper, so if you have a schema 1.0 file, you should convert it to a 2.2 file. There's a [Python script in the repository](https://github.com/czlee/debatekeeper/blob/master/misc/convert_to_schema_2.py) that'll help you do that._
-
 > _Note: In the user interface we call it a "debate style", and in the source code we call it a "debate format".  On this page I use the terms interchangeably._
+
+> Version information: This page reflects Debatekeeper version 1.3, which was released in October 2021. The current schema version is 2.2. Schema version 1.0 is no longer supported.
 
 # Quick start
 
@@ -29,13 +19,7 @@ You need to write an XML file on your computer, and load it into your phone (_e.
 
 # Where to put the file
 
-_Warning: This is changing in an upcoming version of Debatekeeper!_
-
-**Debatekeeper version 1.2 (most people):** You should create a directory called **debatekeeper** in (the root directory of) your phone, and place the XML file in there. It must have the file extension **.xml**.  If you give your file the same name as one of the built-in styles, then your custom file will override the built-in style. Otherwise, Debatekeeper will just add it to the list.
-
-The easiest way to do this is with a USB cable and your computer. But you could also e-mail it to yourself or load it in through cloud storage like Dropbox or Google Drive, so long as you can find a way to save it to the "debatekeeper" directory.
-
-**Debatekeeper version 1.3 (beta):** From the Styles screen, click on "Import file" in the options menu (the "⋮" in the top-right), and select your file. Alternatively, you might be able to just open the XML file on your phone.
+From the Styles screen, click on "Import file" in the options menu (the "⋮" in the top-right), and select your file. Alternatively, you might be able to just open the XML file on your phone.
 
 When Debatekeeper 1.3 imports a file, it saves it in an Android-managed location. This will be deleted if you uninstall Debatekeeper, so be sure to keep a copy of the XML file somewhere else as well. (It is possible to access the Android-managed location—see [Custom format changes in version 1.3](https://github.com/czlee/debatekeeper/wiki/Custom-format-changes-in-version-1.3).)
 
