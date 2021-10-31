@@ -78,7 +78,7 @@ _New in schema version 2.2._ This version number must be an integer, like "1" (n
 </languages>
 ```
 
-_Optional, new in schema version 2.2._ A list of languages supported by the file. This must be specified for all files that support two or more languages. The text in the `<language>` elements must be a language code as defined by BCP 47 language tag. These should be specified in order of preference. For example, if the format has a "native" language (_e.g._, English for British Parliamentary; German for Open Parliamentary), that should be specified first.
+_Optional, new in schema version 2.2._ A list of languages supported by the file. This must be specified for all files that support two or more languages. The text in the `<language>` elements must be a language code as defined by BCP 47 language tag. These should be specified in order of preference. For example, if the format has a "native" language (_e.g._, English for British Parliamentary; German for Open Parliamentary), that should be specified first. Roughly speaking, the app will choose the most preferred language in the user's settings, or fall back to the first `<language>` element if the user and format share no common languages.
 
 See the [multilingual formats section](#Multilingual-formats) for more details. See the [bp.xml file](https://github.com/czlee/debatekeeper/blob/master/app/src/main/assets/formats/bp.xml) for an example.
 
@@ -262,10 +262,10 @@ If a format is practised in multiple languages, or if the format should be trans
 
 To support multiple languages, a file should:
 
-1. Declare the languages it supports in the `<languages>...</languages>` element (see above).
+1. Declare the languages it supports in the `<languages>...</languages>` element ([see above](#Languages-supported)).
 2. Provide translations of all human-readable strings into each of those languages, using the `xml:lang` attribute.
 
-Languages are specified as BCP 47 language tags. Type "BCP 47" into your favourite search engine to learn more. To give some common examples: English is `en`, Spanish is `es`, German is `de`, Chinese is `zh`, French is `fr`, Arabic is `ar`.
+Languages are specified as BCP 47 language tags. Type "BCP 47" into your favourite search engine to learn more. To give some common examples: English is `en`, Spanish is `es`, German is `de`, Chinese is `zh`, French is `fr`, Arabic is `ar`. Regional variants are supported, so _e.g._ you can use `en-GB` and `en-US` for British and American English (if the two would actually differ).
 
 It is not necessary to declare the `xml` namespace. Where multiple translations of a text element are provided, those elements should all be next to each other in the file.
 
