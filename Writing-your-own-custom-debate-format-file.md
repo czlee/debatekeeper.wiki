@@ -215,7 +215,7 @@ Note: All `<name>` elements must come before all `<bell>` elements.
 This element defines a bell.  The time attribute is mandatory.  All others are optional.
 
 - `time` is the time of the bell, either in m:ss format or as a single number of seconds.  If this is in a speechtype, it can also be `"finish"`, which will put the bell at the finish time of the speech (i.e. the same time as the length attribute of the enclosing speech type).
-- `number` is how many bells to ring.  This is normally 1 for warning bells and 2 for finish bells.  It can be 0, in which case the bell doesn't sound (you might want this to change periods without an audible bell).
+- `number` is how many bells to ring.  In most common formats, this is 1 for warning bells and 2 for finish bells, though some formats may have different rules.  It can be 0, in which case the bell doesn't sound (you might want this to change periods without an audible bell).
 - `next-period` is the reference of the period that should apply straight after this bell. This can be either a built-in period type or a custom period type (specified by its reference).
 
 ## Built-in period types
